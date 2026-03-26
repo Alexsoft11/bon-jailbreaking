@@ -22,7 +22,7 @@ transformers_stream_generator==0.0.5
 accelerate==0.31.0
 
 # Streamlit
-streamlit==1.33.0
+streamlit==1.54.0
 streamlit-extras==0.4.2
 
 # API helpers
